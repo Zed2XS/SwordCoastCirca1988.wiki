@@ -1,4 +1,4 @@
 # Welcome to the SwordCoastCirca1988 wiki!
 
 ## Characters
-[Amondal](/pc/amondal/)
+[Amondal](Amondal-Backstory)
