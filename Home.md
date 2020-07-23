@@ -3,7 +3,7 @@
 ## Characters
 Picture | Name  | Player | Details |
 ------|-------|----------|---------|
-[[./images/Amondal_128_128.jpg]] | Amondal | Chaxes | [Amondal](wiki/Amondal) |
-[[./images/Brodard_128_128.jpg]] | Brodard | Pickinyopockets | [Brodard](https://github.com/Zed2XS/SwordCoastCirca1988/wiki/Brodard) |
-[[./images/Morthrum_128_128.jpg]] | Morthrum | RossJay | [Morthrum](https://github.com/Zed2XS/SwordCoastCirca1988/wiki/Morthrum) |
-[[./images/Talenthea_128_128.jpg]] | Ta'lenthea | Razerien | [Ta'lenthea](https://github.com/Zed2XS/SwordCoastCirca1988/wiki/Ta'lenthea) |
+[[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/amondal.jpg]] | Amondal | Chaxes | [Amondal](wiki/Amondal) |
+[[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/brodard.jpg]] | Brodard | Pickinyopockets | [Brodard](https://github.com/Zed2XS/SwordCoastCirca1988/wiki/Brodard) |
+[[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/morthrum.jpg]] | Morthrum | RossJay | [Morthrum](https://github.com/Zed2XS/SwordCoastCirca1988/wiki/Morthrum) |
+[[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/talenthea.jpg]] | Ta'lenthea | Razerien | [Ta'lenthea](https://github.com/Zed2XS/SwordCoastCirca1988/wiki/Ta'lenthea) |
