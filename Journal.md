@@ -30,7 +30,7 @@ The party also found...
 | Rahar's Scimitar | +1 Magical                                             |
 | Vanter's Mace    | Gnome design, converts to a morning star               |
 | 2 Hyenas         | Trained attack animals                                 |
-| House Deed       | Deed to a [house in Baldur's Gate](https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/BaldursGateHouse.jpg)                         |
+| House Deed       | Deed to a [house in Baldur's Gate](https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/BaldursGateHouse.jpg) and an old [set of plans for the house](https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/BaldursGateHousePlans.png).|
 | Map to Ranch     | Map to a ranch owned by Rahar outside of Baldur's Gate |
 
 **Mirtual 17 / Day 137**
