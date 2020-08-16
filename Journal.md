@@ -1,7 +1,9 @@
 # Adventure Journal
 
 ## 1350 DR (Spring)
+
 **Mirtul 6 / Day 126**
+
 After being shanghaied onto a ship the party awakes to find they've been drugged and chained up in the hold of a ship.
 
 They met several exceptional people who where also imprisoned.
@@ -16,13 +18,21 @@ They met several exceptional people who where also imprisoned.
 | Vanter     | The vain, egotistical son of the ships captain.  He had two hyena pets.| [[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/vanter.jpg]] |
 
 **Mirtual 10 / Day 130**
+
 The party escape their chains, freed the other prisoners and retook the ship.  They begin sailing back to Baldur's Gate.  They obtained the ownership of a house in Baldur's Gate and a ranch outside of Baldur's Gate.
 
 They party also found...
 
-| Item | Value |
-|:-----|:------|
-|      |       |
+| Item             | Description / Value                                    |
+|:-----------------|:-------------------------------------------------------| 
+| Bag of Gold      | 582 gp                                                 |
+| Bags of Jewels   | 1,213 gp                                               |
+| Rahar's Scimitar | +1 Magical                                             |
+| Vanter's Mace    | Gnome design, converts to a morning star               |
+| 2 Hyenas         | Trained attack animals                                 |
+| House Deed       | Deed to house in Baldur's Gate                         |
+| Map to Ranch     | Map to a ranch owned by Rahar outside of Baldur's Gate |
 
 **Mirtual 17 / Day 137**
-The party 
+
+The party arrives at Baldur's Gate.
