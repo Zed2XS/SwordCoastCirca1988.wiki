@@ -8,14 +8,21 @@ They met several exceptional people who where also imprisoned.
 
 | Name       | Info | Pic |
 |:-----------|:-----|:---:|
-| Vanter     | The vain, egotistical son of the ships captain.  He had two hyena pets.| [[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/img/vanter.jpg]] | 
+| Chun       | A monk from the far east.  His amazing unarmed combat abilities where marred by some bad luck making him look foolish. | [[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/chun.jpg]] |
+| Lander SonOf Taman | A young paladin of Tyr, Lander is easy to like but a little overzealous about justice and honor. | [[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/lander.jpg]] |
+| Manawa     | A member of the Whānau people, a tribe who are known as being outstanding sailors.  There are many superstitions surrounding the Whānau being good luck on a ship and betraying one is bad luck. | [[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/manawa.jpg]] |
+| Rahar      | The captain of the ship and the father of Vanter | [[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/rahar.jpg]]
+| Uruth      | A half-orc and folk hero from Ten Towns in the frozen north. Uruth has become irritated and a bit sensitive to slights by the less accepting people south of the Spine of the World mountains. | [[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/uruth.jpg]] |
+| Vanter     | The vain, egotistical son of the ships captain.  He had two hyena pets.| [[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/vanter.jpg]] |
 
 **Mirtual 10 / Day 130**
 The party escape their chains, freed the other prisoners and retook the ship.  They begin sailing back to Baldur's Gate.  They obtained the ownership of a house in Baldur's Gate and a ranch outside of Baldur's Gate.
 
 They party also found...
 
-| 
+| Item | Value |
+|:-----|:------|
+|      |       |
 
 **Mirtual 17 / Day 137**
 The party 
