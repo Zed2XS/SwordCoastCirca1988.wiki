@@ -21,7 +21,7 @@ They met several exceptional people who where also imprisoned.
 
 The party escape their chains, freed the other prisoners and retook the ship.  They begin sailing back to Baldur's Gate.  They obtained the ownership of a house in Baldur's Gate and a ranch outside of Baldur's Gate.
 
-They party also found...
+The party also found...
 
 | Item             | Description / Value                                    |
 |:-----------------|:-------------------------------------------------------| 
@@ -30,7 +30,7 @@ They party also found...
 | Rahar's Scimitar | +1 Magical                                             |
 | Vanter's Mace    | Gnome design, converts to a morning star               |
 | 2 Hyenas         | Trained attack animals                                 |
-| House Deed       | Deed to house in Baldur's Gate                         |
+| House Deed       | Deed to a [house in Baldur's Gate](https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/BaldursGateHouse.jpg)                         |
 | Map to Ranch     | Map to a ranch owned by Rahar outside of Baldur's Gate |
 
 **Mirtual 17 / Day 137**
