@@ -8,7 +8,7 @@ They met several exceptional people who where also imprisoned.
 
 | Name       | Info | Pic |
 |:-----------|:-----|:---:|
-| Vanter     | The vain, egotistical son of the ships captain.  He had two hyena pets.| ![]() | 
+| Vanter     | The vain, egotistical son of the ships captain.  He had two hyena pets.| [[https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/vanter.jpg]] | 
 
 **Mirtual 10 / Day 130**
 The party escape their chains, freed the other prisoners and retook the ship.  They begin sailing back to Baldur's Gate.  They obtained the ownership of a house in Baldur's Gate and a ranch outside of Baldur's Gate.
