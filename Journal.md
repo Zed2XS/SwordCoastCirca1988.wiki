@@ -31,7 +31,7 @@ The party also found...
 | Vanter's Mace    | Gnome design, converts to a morning star               |
 | 2 Hyenas         | Trained attack animals                                 |
 | House Deed       | Deed to a [house in Baldur's Gate](https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/BaldursGateHouse.jpg) and an old [set of plans for the house](https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/BaldursGateHousePlans.png). |
-| House State      | The actual [state of the house](https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/BaldursGateHousePlansInitialState.png) is in pretty poor condition.  It's been through a fire and is missing the second floor on over half of the house.  The portion of the house that isn't burned has suffered from exposure to the elements and the wood is rotten and molded leaving only a small portion still intact, though still in terrible condition. |
+| House State      | The actual [state of the house](https://raw.githubusercontent.com/wiki/Zed2XS/SwordCoastCirca1988/images/BaldursGateHousePlansInitialState.png) is in pretty poor condition.  It's been through a fire and is missing the second floor on over half of the house.  The portion of the house that isn't burned has suffered from exposure to the elements and the wood is rotten and molded leaving only a small portion still intact, though still in terrible condition.  The stone structure is still very good.  Restored it would be a mansion. |
 | Map to Ranch     | Map to a ranch owned by Rahar outside of Baldur's Gate |
 
 **Mirtual 17 / Day 137**
